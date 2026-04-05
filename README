@@ -1,0 +1,17 @@
+README
+PIPELINE ETL PROYECTO CLASE
+1. Carga de conjunto de datos
+2. Corrección nombre columna de clientes
+3. Anonimización de la información
+	3.1 Codificación de clientes a partir del número 1001
+	3.2 Codificación de ciudades a partir del número 101
+	3.3 Codificación de departamentos a partir del número 01
+4. Extracción de mapas de códigos para referencia futura
+5. Verificación de nulos en columnas: cliente, departamento y referencia
+6. Verificación de nulos en datos de ventas
+7. Tratamiento de nulos
+8. Verificación de datos atípicos (outliers)
+9. Ordenamiento de columnas para dar orden lógico al conjunto de datos
+10. Adición de columna año para unificación de conjuntos de datos
+11. Merge
+12. Creación de dashborad con Streamlit
